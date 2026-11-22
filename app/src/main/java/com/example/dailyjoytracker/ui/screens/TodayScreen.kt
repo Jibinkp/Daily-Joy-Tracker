@@ -72,17 +72,8 @@ fun TodayScreen() {
         "Sleep"
     )
 
-    var selectedTab by remember {
-        mutableStateOf(BottomTab.Today)
-    }
-
     Scaffold(
-        bottomBar = {
-            BottomNavigationBar(
-                selectedTab = selectedTab,
-                onTabSelected = { selectedTab = it }
-            )
-        }
+
     ) { padding ->
 
         LazyColumn(
