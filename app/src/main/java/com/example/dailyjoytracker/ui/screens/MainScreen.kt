@@ -69,7 +69,7 @@ fun MainScreen() {
             }
 
             composable("routines") {
-                // RoutinesScreen()
+                 RoutinesScreen()
             }
 
             composable("stats") {
